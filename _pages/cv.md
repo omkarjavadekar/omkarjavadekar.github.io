@@ -24,17 +24,14 @@ font-weight: 600 !important;
 letter-spacing: -0.01em;
 }
 
-:root {
---global-theme-color: #0f6f63 !important;
---global-hover-color: #0f6f63 !important;
---global-highlight-color: #a84632 !important;
-}
-
 html[data-theme="dark"] {
---global-theme-color: #2f9e8f !important;
---global-hover-color: #2f9e8f !important;
 --global-bg-color: #1b1815 !important;
 --global-card-bg-color: #241f1b !important;
+}
+
+/* 1c. Underline the active nav tab */
+.navbar-nav .nav-item.active > .nav-link {
+border-bottom: 2px solid var(--global-theme-color);
 }
 
 /* 2. Set the base size ONLY on the body so headers stay big */
