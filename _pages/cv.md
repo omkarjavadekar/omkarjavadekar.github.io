@@ -29,9 +29,26 @@ html[data-theme="dark"] {
 --global-card-bg-color: #241f1b !important;
 }
 
-/* 1c. Underline the active nav tab */
+/* 1c. Put each nav tab's name in a box */
+.navbar-nav .nav-item > .nav-link {
+border: 1px solid var(--global-divider-color);
+border-radius: 6px;
+padding: 0.3em 0.8em;
+margin: 0 0.15em;
+}
+
+.navbar-nav .nav-item > .nav-link:hover {
+border-color: var(--global-hover-color);
+}
+
 .navbar-nav .nav-item.active > .nav-link {
-border-bottom: 2px solid var(--global-theme-color);
+background-color: var(--global-theme-color);
+border-color: var(--global-theme-color);
+color: #fff;
+}
+
+.navbar-nav .nav-item.active > .nav-link:hover {
+color: #fff;
 }
 
 /* 2. Set the base size ONLY on the body so headers stay big */
