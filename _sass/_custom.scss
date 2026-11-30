@@ -1,0 +1,20 @@
+/*******************************************************************************
+ * Local site customizations (personal aesthetic refresh).
+ * Additive only — does not redefine theme variables; see _sass/_variables.scss
+ * for the palette override that drives colors across every page.
+ ******************************************************************************/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Roboto Slab", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+a {
+  text-underline-offset: 2px;
+}
