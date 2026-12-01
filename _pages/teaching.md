@@ -110,7 +110,7 @@ I have been a Teaching Assistant for the following Mathematics (MA) and Statisti
 <table>
 <tr>
 <td style="width:28%;"><strong>July–October 2026</strong></td>
-<td><a href="https://nptel.ac.in/courses/111106138" target="_blank">Computational Commutative Algebra</a> (Ongoing)</td>
+<td><a href="https://nptel.ac.in/courses/111106138" target="_blank">Computational Commutative Algebra</a></td>
 </tr>
 
 <tr>
