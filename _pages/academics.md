@@ -35,26 +35,6 @@ html[data-theme="dark"] {
   border-bottom: 2px solid var(--global-theme-color);
 }
 
-  /* 1d. Give the navbar a blueish backdrop */
-  .navbar {
-      background-color: #1e3a5f !important;
-  }
-
-  .navbar-brand,
-  .navbar-nav .nav-link {
-      color: #e8f1fb !important;
-  }
-
-  .navbar-nav .nav-link:hover {
-      color: #ffffff !important;
-      background-color: rgba(255, 255, 255, 0.08);
-      border-radius: 4px;
-  }
-
-  .navbar-toggler-icon {
-      filter: invert(1);
-  }
-
 /* 2. Set the base size ONLY on the body so headers stay big */
 body {
   font-size: 16px;
