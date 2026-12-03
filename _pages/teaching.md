@@ -74,7 +74,7 @@ a[rel~="external"]::after {
   font-size: 0.75em;
   transform: translateY(-0.1em);
 }
-</style>
+/* Keep the site name and all nav tabs on a single line instead of wrapping */ .navbar > .container { flex-wrap: nowrap; } .navbar-brand { flex-shrink: 0; white-space: nowrap; } .navbar-collapse, .navbar-nav { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; } .navbar-nav .nav-item { flex-shrink: 0; } .navbar-nav .nav-link { white-space: nowrap; } </style>
 
 <h4 style="color:#8B008B; text-align:center;">Teaching at CMI</h4>
 
