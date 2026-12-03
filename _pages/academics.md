@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /academics/
-title: Academics
+title: Academic Activities
 nav: true
 nav_order: 3
 description: ""
