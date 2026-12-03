@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: Teaching and Mentoring
+title: Teaching & Mentoring
 description: ""
 nav: true
 nav_order: 4
