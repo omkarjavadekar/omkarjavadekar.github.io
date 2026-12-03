@@ -52,6 +52,6 @@ display: none;
 .post-header .post-description {
 display: none;
 }
-</style>
+/* Keep the site name and all nav tabs on a single line instead of wrapping */ .navbar > .container { flex-wrap: nowrap; } .navbar-brand { flex-shrink: 0; white-space: nowrap; } .navbar-collapse, .navbar-nav { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; } .navbar-nav .nav-item { flex-shrink: 0; } .navbar-nav .nav-link { white-space: nowrap; } </style>
 
 To be updated
